@@ -17,4 +17,9 @@ print(shopping)
 
 # Replace bananas with grapes
 
+shopping[shopping.index("bananas")] = "grapes"
+print(shopping)
+
 # Add yoghurt, just after milk
+shopping.insert(shopping.index("milk") + 1, "yogurt")
+print(shopping)
